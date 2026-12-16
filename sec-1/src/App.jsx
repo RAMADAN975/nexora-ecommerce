@@ -1,5 +1,30 @@
+import { Route, Routes } from "react-router-dom";
+import Nav from "./Components/Nav";
+import Home from "./Pages/Home";
+import About from "./Pages/About";
+import Contact from "./Pages/Contact";
+import Categories from "./Pages/Categories";
+import Product from "./Pages/Product";
+import Profile from "./Pages/Profile";
+import Footer from "./Components/Footer";
+import Cart from "./Pages/Cart";
+
 const App = () => {
-  return <div className="duration-1000"></div>;
+  return (
+    <div className="duration-1000">
+      <Nav />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/categories" element={<Categories />} />
+        <Route path="/products" element={<Product />} />
+        <Route path="/profile" element={<Profile />} />
+        <Route path="/cart" element={<Cart />} />
+      </Routes>
+      <Footer />
+    </div>
+  );
 };
 
 export default App;
