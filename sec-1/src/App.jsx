@@ -1,13 +1,13 @@
 import { Route, Routes } from "react-router-dom";
 import Nav from "./Components/Nav";
-import Home from "./Pages/Home";
-import About from "./Pages/About";
-import Contact from "./Pages/Contact";
-import Categories from "./Pages/Categories";
-import Product from "./Pages/Product";
-import Profile from "./Pages/Profile";
+import Home from "./Pages/Home/Home";
+import About from "./Pages/About/About";
+import Contact from "./Pages/Contact/Contact";
+import Categories from "./Pages/Categories/Categories";
+import Product from "./Pages/Product/Product";
+import Profile from "./Pages/Profile/Profile";
 import Footer from "./Components/Footer";
-import Cart from "./Pages/Cart";
+import Cart from "./Pages/Cart/Cart";
 
 const App = () => {
   return (
