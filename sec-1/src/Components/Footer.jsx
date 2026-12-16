@@ -8,7 +8,7 @@ import {
   FiPhone,
   FiArrowRight,
 } from "react-icons/fi";
-
+import { Link } from "react-router-dom";
 const Footer = () => {
   return (
     <footer className="bg-[#171522] text-[#F6F3F8]">
