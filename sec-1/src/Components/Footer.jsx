@@ -28,13 +28,13 @@ const Footer = () => {
 
             <div className="flex items-center gap-3 mt-7">
               {[FiInstagram, FiFacebook, FiTwitter].map((Icon, index) => (
-                <a
+                <Link
                   key={index}
-                  href="#"
+                  to="#"
                   className="w-10 h-10 flex items-center justify-center rounded-full border border-white/10 text-[#B9B5C3] hover:bg-[#7928CA] hover:text-white hover:border-[#7928CA] transition-all duration-300"
                 >
                   <Icon size={17} />
-                </a>
+                </Link>
               ))}
             </div>
           </div>
@@ -47,41 +47,41 @@ const Footer = () => {
 
             <ul className="space-y-4 text-sm text-[#A6A2B0]">
               <li>
-                <a href="/" className="hover:text-[#B69AE5] transition-colors">
+                <Link to="/" className="hover:text-[#B69AE5] transition-colors">
                   Home
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="/products"
+                <Link
+                  to="/products"
                   className="hover:text-[#B69AE5] transition-colors"
                 >
                   Shop
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="/categories"
+                <Link
+                  to="/categories"
                   className="hover:text-[#B69AE5] transition-colors"
                 >
                   Categories
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="/about"
+                <Link
+                  to="/about"
                   className="hover:text-[#B69AE5] transition-colors"
                 >
                   About Us
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="/contact"
+                <Link
+                  to="/contact"
                   className="hover:text-[#B69AE5] transition-colors"
                 >
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -94,29 +94,29 @@ const Footer = () => {
 
             <ul className="space-y-4 text-sm text-[#A6A2B0]">
               <li>
-                <a href="#" className="hover:text-[#B69AE5] transition-colors">
+                <Link to="#" className="hover:text-[#B69AE5] transition-colors">
                   FAQs
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#B69AE5] transition-colors">
+                <Link to="#" className="hover:text-[#B69AE5] transition-colors">
                   Shipping Information
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#B69AE5] transition-colors">
+                <Link to="#" className="hover:text-[#B69AE5] transition-colors">
                   Returns & Refunds
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#B69AE5] transition-colors">
+                <Link to="#" className="hover:text-[#B69AE5] transition-colors">
                   Privacy Policy
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#B69AE5] transition-colors">
+                <Link to="#" className="hover:text-[#B69AE5] transition-colors">
                   Terms & Conditions
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
