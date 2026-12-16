@@ -17,8 +17,8 @@ import {
 
 const Nav = () => {
   return (
-    <nav className="sticky container top-0 z-50 w-full border-b border-gray-200 bg-white shadow-sm dark:border-gray-800 dark:bg-[#111827]">
-      <div className="mx-auto  flex h-19 max-w-[1600px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+    <nav className="sticky  top-0 z-50 w-full border-b border-gray-200 bg-white shadow-sm dark:border-gray-800 dark:bg-[#111827]">
+      <div className="mx-auto container  flex h-19 max-w-[1600px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <Link
           to="/"
