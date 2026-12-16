@@ -7,6 +7,7 @@ const ProductsContext = ({ children }) => {
   const [filteredproducts, setFilterdProducts] = useState([]);
   const [categoriesProducts, setCategoriesProducts] = useState("all");
   const [sortProducts, setSortProducts] = useState("featured");
+  const [searchInput, setSearchInput] = useState("");
 
   const getProducts = async () => {
     const apiLink = "https://fakestoreapi.com/products";
@@ -40,14 +41,32 @@ const ProductsContext = ({ children }) => {
     } else if (sortProducts === "price-low") {
       result.sort((a, b) => a.price - b.price);
     }
+
+    // Search
+    if (searchInput.trim() !== "") {
+      result = result.filter((product) =>
+        product.title.toLowerCase().includes(searchInput.toLowerCase()),
+      );
+    }
+
     setFilterdProducts(result);
   };
+
+  //   const searchProducts = () => {
+  //     let search = products.filter((product) =>
+  //       product.title.toLowerCase().includes(searchInput.toLowerCase()),
+  //     );
+  //     setFilterdProducts(search);
+  //   };
+
   useEffect(() => {
     getProducts();
+    // searchProducts();
   }, []);
+
   useEffect(() => {
     filterAndSortProducts();
-  }, [products, sortProducts, categoriesProducts]);
+  }, [products, sortProducts, categoriesProducts, searchInput]);
 
   return (
     <productsStore.Provider
@@ -58,6 +77,8 @@ const ProductsContext = ({ children }) => {
         setSortProducts,
         setCategoriesProducts,
         filteredproducts,
+        setSearchInput,
+        searchInput,
       }}
     >
       {children}

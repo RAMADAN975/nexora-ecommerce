@@ -8,8 +8,13 @@ import ProductCard from "./../../Components/ProductCard";
 import { useProducts } from "../../Context/ProductsContext";
 
 const Products = () => {
-  const { products, setCategoriesProducts, setSortProducts, filteredproducts } =
-    useProducts();
+  const {
+    setSearchInput,
+    setCategoriesProducts,
+    setSortProducts,
+    filteredproducts,
+    searchInput,
+  } = useProducts();
   return (
     <main className="min-h-screen bg-[#F6F3F8] text-[#171522]">
       {/* Hero Section */}
@@ -68,6 +73,8 @@ const Products = () => {
 
             <input
               type="text"
+              value={searchInput}
+              onChange={(e) => setSearchInput(e.target.value)}
               placeholder="Search products..."
               className="w-full bg-white border border-[#171522]/10 rounded-xl pl-12 pr-4 py-3.5 text-sm outline-none focus:border-[#7928CA] transition-colors placeholder:text-[#A29EAA]"
             />
